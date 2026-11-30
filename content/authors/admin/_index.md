@@ -74,7 +74,7 @@ highlight_name: true
 ---
 **I am on the industry job market for full-time industry research positions starting in 2027. Please feel free to contact me!**
 
-I am a 2nd year PhD student at Carnegie Mellon University's Language Technologies Institute, co-advised by Professor [Mona Diab](https://lti.cs.cmu.edu/people/222228496/mona-diab) at CMU and Professor [Zhijing Jin](https://zhijing-jin.com/home/) at the University of Toronto.
+I am a 2nd/4th year PhD student at Carnegie Mellon University's Language Technologies Institute, co-advised by Professor [Mona Diab](https://lti.cs.cmu.edu/people/222228496/mona-diab) at CMU and Professor [Zhijing Jin](https://zhijing-jin.com/home/) at the University of Toronto.
 
 I aim to develop training methods that make language models and agents more reliable, adaptive, and useful to the people they serve. My research studies where current systems fall short in learning from ongoing experience, generating and refining research ideas, and communicating effectively, as well as how language models struggle with hallucination, honesty, and alignment. By understanding these limitations, I hope to design learning methods that help models and agents improve over time while remaining trustworthy and effective in real world use.
 
