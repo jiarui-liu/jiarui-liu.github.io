@@ -23,6 +23,10 @@ sections:
         - [Jul. 2026] Two papers received Best Paper Awards at the ICML 2026 RLxF Workshop!
         - [May. 2026] I started my research intern at Meta in Redmond!
         - [May. 2026] PaperMentor to appear in ACL 2026 Demo and CauSciBench to appear in ICML 2026!
+
+        <details>
+        <summary>Show more news</summary>
+
         - [Jan. 2026] Two papers to appear in EACL 2026!
         - [Jan. 2026] I am a TA for 11-830 Ethics, Safety, and Social Impact in NLP and LLMs at CMU this spring!
         - [Dec. 2025] Invited talk at Nice-NLP on honest language models for deductive reasoning.
@@ -35,6 +39,8 @@ sections:
         - [May. 2024] I started my applied scientist intern at Amazon AWS!
         - [Mar. 2024] One paper to appear in NAACL 2024 as Oral Presentation!
         - [Jan. 2024] One paper to appear in ICLR 2024, see you in Vienna!
+
+        </details>
     design:
       columns: '2'
   - block: collection
