@@ -47,7 +47,7 @@ image:
   preview_only: true
 
 projects: []
-publication_short: 'Preprint 2026'
+publication_short: 'Nature Reviews Computing (Accepted)'
 
 links:
 - name: SSRN

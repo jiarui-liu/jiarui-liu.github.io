@@ -16,6 +16,9 @@ sections:
       title: News📢
       subtitle: ''
       text: |-
+        - [Nov. 2026] I am on the industry job market! Feel free to reach out at jiaruil5@andrew.cmu.edu.
+        - [Oct. 2026] Our test-time learning survey is accepted to Nature Reviews Computing!
+        - [Oct. 2026] Two papers to appear in EMNLP 2026!
         - [Aug. 2026] I am a TA for 11-768 AI Agents at CMU this fall!
         - [Jul. 2026] Two papers received Best Paper Awards at the ICML 2026 RLxF Workshop!
         - [May. 2026] I started my research intern at Meta in Redmond!

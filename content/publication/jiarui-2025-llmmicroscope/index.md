@@ -1,7 +1,7 @@
 ---
 # Documentation: https://wowchemy.com/docs/managing-content/
 
-title: 'LLM Microscope: What Model Internals Reveal About Answer Correctness and Context Use'
+title: 'LLM Microscope: What Model Internals Reveal About Answer Correctness and Context Utilization'
 summary: ''
 authors:
 - Jiarui Liu*

@@ -5,12 +5,13 @@ title: 'CLT-Forge: A Scalable Library for Cross-Layer Transcoders and Attributio
 summary: ''
 authors:
 - Florent Draye
-- Abir Harrasse
 - Vedant Palit
+- Abir Harrasse
 - Tung-Yu Wu
 - Jiarui Liu
 - Punya Syon Pandey
 - Roderick Wu
+- Chih-Hao Hsu
 - Terry Jingchen Zhang
 - Zhijing Jin
 - Bernhard Schölkopf
@@ -26,9 +27,11 @@ image:
   preview_only: true
 
 projects: []
-publication_short: 'Preprint 2026'
+publication_short: 'EMNLP 2026 Demo'
 
 links:
+- name: ACL Anthology
+  url: https://aclanthology.org/2026.emnlp-demos.80/
 - name: Arxiv
   url: https://arxiv.org/abs/2603.21014
 
