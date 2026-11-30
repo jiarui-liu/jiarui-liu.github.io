@@ -72,7 +72,7 @@ social:
 # Highlight the author in author lists? (true/false)
 highlight_name: true
 ---
-**I am on the industry job market for full-time industry research positions starting in 2027. Please feel free to contact me at [jiaruil5@andrew.cmu.edu](mailto:jiaruil5@andrew.cmu.edu).**
+**I am on the industry job market for full-time industry research positions starting in 2027. Please feel free to contact me!**
 
 I am a 2nd year PhD student at Carnegie Mellon University's Language Technologies Institute, co-advised by Professor [Mona Diab](https://lti.cs.cmu.edu/people/222228496/mona-diab) at CMU and Professor [Zhijing Jin](https://zhijing-jin.com/home/) at the University of Toronto.
 

@@ -16,7 +16,7 @@ sections:
       title: News📢
       subtitle: ''
       text: |-
-        - [Nov. 2026] I am on the industry job market! Feel free to reach out at jiaruil5@andrew.cmu.edu.
+        - [Nov. 2026] I am on the industry job market, please feel free to contact me!
         - [Oct. 2026] Our test-time learning survey is accepted to Nature Reviews Computing!
         - [Oct. 2026] Two papers to appear in EMNLP 2026!
         - [Aug. 2026] I am a TA for 11-768 AI Agents at CMU this fall!
